@@ -16,6 +16,6 @@ Pour prévisualiser l’interface dans un navigateur, servez `www/` avec un serv
 
 ## APK avec GitHub Actions
 
-Le workflow `../.github/workflows/android-apk.yml` génère un APK de débogage à chaque push ou pull request, et peut également être lancé manuellement depuis l’onglet **Actions** de GitHub. Après l’exécution, téléchargez l’artefact **gestion-ordures-debug-apk**.
+Le workflow `.github/workflows/android-apk.yml` génère un APK de débogage à chaque push ou pull request, et peut également être lancé manuellement depuis l’onglet **Actions** de GitHub. Après l’exécution, téléchargez l’artefact **gestion-ordures-debug-apk**.
 
 Cet APK sert aux tests et n’est pas signé pour une publication sur le Play Store.
