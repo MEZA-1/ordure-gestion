@@ -9,7 +9,7 @@ npm ci
 npm run android:add
 npm run android:sync
 ```
-
+MERCI
 Ouvrez ensuite `android/` avec Android Studio ou lancez `android/gradlew assembleDebug` depuis une machine équipée d’un JDK et du SDK Android. Le dossier `android/` est généré et ignoré par Git.
 
 Pour prévisualiser l’interface dans un navigateur, servez `www/` avec un serveur HTTP local.
