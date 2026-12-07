@@ -1,0 +1,17 @@
+{
+  "name": "gestion-ordures-mobile",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Application mobile de gestion des collectes de déchets",
+  "scripts": {
+    "android:add": "cap add android",
+    "android:sync": "cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.4.3",
+    "@capacitor/core": "^7.4.3"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.4.3"
+  }
+}
